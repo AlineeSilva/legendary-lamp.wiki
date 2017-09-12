@@ -1,6 +1,6 @@
 #Install Java 
 
-open windows PowerShell abd type:
+open windows PowerShell and type:
 
      > java -version
 
