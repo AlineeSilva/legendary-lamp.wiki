@@ -1,4 +1,10 @@
-Install Java 
+#Install Java 
+
+open windows PowerShell abd type:
+
+     > java -version
+
+
 
 Get latest release 
 
